@@ -29,7 +29,7 @@ export const projectsData = [
     id: 4,
     title: "Collabspace",
     description:
-      "Collabspace: project management and team collaboration platform with dashboards, kanban tasks, chat, meetings, reports and AI assistant. Bilingual (EN/AR) with RTL support. Built with Next.js, TypeScript, Tailwind and shadcn/ui.",
+      "Collabspace: project management and team collaboration platform with dashboards, kanban tasks, chat, meetings, reports and AI assistant. Bilingual (EN/AR) with RTL support. Built with React.js, TypeScript, Tailwind and shadcn/ui.",
     image: "/Collabspace.png",
     gitUrl: "https://github.com/Sarazakarya/CollabPSpace",
     previewUrl: "https://collab-p-space.vercel.app/",
