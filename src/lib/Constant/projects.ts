@@ -11,7 +11,7 @@ export const projectsData = [
   {
     id: 2,
     title: "Clinca",
-    description: "blog website using Neextjs, MongoDb ,tailwind ,Shadn cn",
+    description: "A team-built clinic platform with full RTL support, built using Next.js, TypeScript, and Tailwind CSS. The codebase follows Atomic Design with a feature-based modular structure, and i18n is handled with next-intl.",
     image: "/clinca.png",
     gitUrl: "https://github.com/Sarazakarya/Clinica",
     previewUrl: "https://clinica-kohl-six.vercel.app/",
@@ -27,6 +27,15 @@ export const projectsData = [
   },
   {
     id: 4,
+    title: "Collabspace",
+    description:
+      "Collabspace: project management and team collaboration platform with dashboards, kanban tasks, chat, meetings, reports and AI assistant. Bilingual (EN/AR) with RTL support. Built with Next.js, TypeScript, Tailwind and shadcn/ui.",
+    image: "/Collabspace.png",
+    gitUrl: "https://github.com/Sarazakarya/CollabPSpace",
+    previewUrl: "https://collab-p-space.vercel.app/",
+  },
+  {
+    id: 5,
     title: "blog  Website",
     description:
       "Built a multi-page business website using Next.js and TypeScript, including Home, Portfolio, Blog, About, Contact, and Dashboard using Neextjs, MongoDb ,tailwind ,Shadn cn",
@@ -36,7 +45,7 @@ export const projectsData = [
   },
 
   {
-    id: 5,
+    id: 6,
     title: "Fitness  Website",
     description:
       " Developed a Fitness App using React, Tailwind CSS, and Shadcn UI to manage platform data and operations efficiently Handled global state using Redux Toolkit for seamless data flow across complex data management features",
@@ -46,7 +55,7 @@ export const projectsData = [
   },
 
   {
-    id: 6,
+    id: 7,
     title: "Grocery E-Commerce Platform",
     description:
       "Collaborated within a development team to build a high-performance grocery e-commerce platform using React,",
@@ -55,7 +64,7 @@ export const projectsData = [
     previewUrl: "https://grocery-r10-team-3.vercel.app/",
   },
   {
-    id: 7,
+    id: 8,
     title: "Caffe  Platform",
     description:
       "A responsive single-page Café website showcasing a modern design, smooth user experience, and reusable UI components.",
